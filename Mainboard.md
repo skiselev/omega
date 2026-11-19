@@ -494,6 +494,8 @@ The source code (PLD) files are also provided in the directory mentioned above. 
   * Initial version
 
 ## Known Issues
+* Versions 1.0 - 1.5
+  * V9938 support: It [has been reported](https://github.com/skiselev/omega/issues/62) that pin 5 tied low on Omega might prevent the V3398 VDP from working properly. The workaround is to disconnect that pin, either by bending it outward, so it doesn't go into the socket, or by cutting the trace going to pin 5 on the bottom side of the board.
 * Version 1.4
   * Joystick A Trigger 2 is swapped with Joystick B Trigger 1. Workaround:
     * Disconnect (e.g., cut the traces) U4 pin 12 and U42 pin 13, and U4 pin 11 and U42 pin 11
